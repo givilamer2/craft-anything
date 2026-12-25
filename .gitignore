@@ -1,0 +1,8 @@
+# Downloaded release artifacts
+*.deb
+*.tar.gz
+*.zip
+*.AppImage
+*.asc
+craft-anything-*/
+SHA256SUMS.txt
